@@ -12,7 +12,7 @@
 
 </div>
  
-## Quick start 
+## Quick start  
 
 Build from source:
 
