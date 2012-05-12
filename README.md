@@ -14,7 +14,7 @@
   
 ## Quick start  
  
-Build from source:
+Build from source: 
 
 ```bash
 git clone https://github.com/ggml-org/ggml
