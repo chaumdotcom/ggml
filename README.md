@@ -11,9 +11,9 @@
 [![CI](https://github.com/ggml-org/ggml/actions/workflows/build-cpu.yml/badge.svg)](https://github.com/ggml-org/ggml/actions/workflows/build-cpu.yml)
 
 </div>
- 
+  
 ## Quick start  
-
+ 
 Build from source:
 
 ```bash
